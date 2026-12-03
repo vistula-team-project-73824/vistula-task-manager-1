@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+
+  <main class="container">
+    <header class="hero">
+      <div class="hero-emoji">📝</div>
+      <h1>Task Manager</h1>
+      <p class="subtitle">Get things done, one tiny step at a time ✨</p>
+      <div class="hero-meta">
+        <span class="chip">🎓 Student ID: <span id="student-id">73840</span></span>
+        <a id="contribution-link" class="chip chip-link" href="contribution.html">🤝 Team Contribution</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <form id="task-form">
+        <input type="text" id="task-title" placeholder="What do you need to do?" required>
+        <textarea id="task-description" placeholder="Add some details (optional)" rows="2"></textarea>
+        <div class="form-buttons">
+          <button type="submit" id="task-submit">➕ Add task</button>
+          <button type="button" id="task-cancel" hidden>Cancel</button>
+        </div>
+      </form>
+      <p id="status-message" role="status"></p>
+    </section>
+
+    <section class="card">
+      <div class="progress-head">
+        <h2>My tasks</h2>
+        <span id="progress-text">0 / 0 done</span>
+      </div>
+      <div class="progress"><div id="progress-bar"></div></div>
+      <div id="task-list"></div>
+    </section>
+
+    <footer>Made with 💜 at Vistula</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
